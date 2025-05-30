@@ -1,1 +1,1 @@
-R
+Cuando se ejecutaba en la terminal el código de `Inter.py` se puede observar como aparecía la ventana con el titulo MainWindow la cual fue diseñada con el Qt Designer. En ella se podía escribir en los cuadros de texto en el que el primero es el nombre del archivo que se va a crear, el segundo es el texto que se va a escribir 
