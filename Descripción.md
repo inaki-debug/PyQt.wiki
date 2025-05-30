@@ -1,1 +1,1 @@
-Des
+Descripción de los códigos Inter.py y interfaz.py
