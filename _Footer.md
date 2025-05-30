@@ -45,6 +45,19 @@ Esta función se activa cuando el boton es oprimido.
 * Muestra la ventana principal.
 * exec_() mantiene la ventana abierta hasta que el usuario la cierre.
 
+Para generar el código para la configuración de la interfaz gráfica (setupUi) se escribe el siguiente comando en la terminal:
+
+`pyuic5.exe -x interfaz.ui -o interfaz.py`
+
+El archivo .ui es el archivo que se creó desde Qt Designer mientras que el .py es el que se va a crear. 
+
+En esta función abajo del setupUi, se puede observar todos los elementos que hemos puesto en la interfaz utilizando Qt Designer junto con su nombre y el tipo de elemento que es. 
+
+![image](https://github.com/user-attachments/assets/9522d582-d02b-464b-9af0-76cfaaf60fe4)
+
+
+
+
 
 
 
