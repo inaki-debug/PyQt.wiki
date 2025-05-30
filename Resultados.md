@@ -3,3 +3,4 @@ Cuando se ejecutaba en la terminal el código de `Inter.py` se puede observar co
 
 ![Image](https://github.com/user-attachments/assets/a6ee3ffd-a8ea-4d83-a27d-6752c7cafc67)
 
+![WhatsApp Image 2025-05-29 at 21 26 21](https://github.com/user-attachments/assets/cffdfea4-fc80-4019-8f20-32b98dd871af)
