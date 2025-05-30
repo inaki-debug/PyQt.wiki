@@ -13,6 +13,7 @@
 * Conecta el botón llamado "Boton" con la función analizar_texto, que se ejecutará cuando el usuario haga clic.
 
 ![image](https://github.com/user-attachments/assets/6d20d327-63c2-4d3b-9724-2ad323bb887b)
+
 Esta función se activa cuando el boton es oprimido.
 * Las primeras tres líneas obtienen los datos desde la interfaz.
 * Nombre_Arch: el nombre que el usuario quiere darle al archivo.
