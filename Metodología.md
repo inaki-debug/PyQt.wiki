@@ -8,4 +8,5 @@
 
 5. A su vez, se creará un archivo.txt con el nombre que se escribió en el primer cuadro de texto y su contenido será la palabra escrita en el segundo cuadro de texto las veces que se indicó en el tercer cuadro. 
 
-![WhatsApp Image 2025-05-29 at 21 26 21 (1)](https://github.com/user-attachments/assets/43d57de5-67c0-4fcb-89ca-22de994f9ff5)
+
+![WhatsApp Image 2025-05-29 at 21 26 21 (2)](https://github.com/user-attachments/assets/73b60242-c766-4a4d-99d1-065fa11162b0)
